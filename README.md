@@ -1,1 +1,1 @@
-# rock-paper-scissor
+Create a Rock Paper Scissors game using HTML and Javascipt on the console
